@@ -1,6 +1,6 @@
 # 953261 Lab 4 — Kad Café Server (Node.js + Express 5)
 
-| | |
+| | |``
 |---|---|
 | **Name** | _your full name_ |
 | **Nickname** | _your nickname_ |
